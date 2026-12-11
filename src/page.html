@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="{lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content="{desc}">
+<link rel="canonical" href="{site}{path}">
+{hreflang}
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{desc}">
+<meta property="og:image" content="{site}/og.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+{autodetect}
+</head>
+<body>
+<header class="top wrap">
+  <a class="brand" href="{path}"><img src="/icon-64.webp" width="32" height="32" alt="">Keymeleon</a>
+  <nav>
+    <a href="#features">{nav_features}</a>
+    <a href="#privacy">{nav_privacy}</a>
+    <details class="langs">
+      <summary title="{lang_label}"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>{name}</summary>
+      <ul>{langlist}</ul>
+    </details>
+  </nav>
+</header>
+<main>
+<section class="hero wrap">
+  <div class="hero-copy">
+    <img src="/icon-256.webp" width="112" height="112" alt="Keymeleon">
+    <h1>{h1a} <span>{h1b}</span></h1>
+    <p class="lead">{lead}</p>
+    <a class="btn" href="{dmg}" data-umami-event="keymeleon-download" data-umami-event-lang="{lang}">{download}</a>
+    <p class="meta">{meta}</p>
+  </div>
+  <div class="mock" aria-hidden="true">
+    <div class="bar"><i></i><i></i><i></i><span>{mock_title}</span></div>
+    <div class="body">
+      <div class="to">{mock_to}</div>
+      <div class="line">{mock_text}<b class="caret"></b><b class="badge">UK</b></div>
+      <div class="line fix"><mark>{wrong}</mark><span>→</span><span class="pick"><b class="en">EN</b><b class="uk">UK</b></span><span>→</span><strong>{right}</strong></div>
+    </div>
+  </div>
+</section>
+{demo}
+<section id="features" class="band">
+  <div class="wrap">
+    <h2>{features_h}</h2>
+    <div class="grid">
+      <div class="card c1"><b>UK</b><h3>{f1t}</h3><p>{f1d}</p></div>
+      <div class="card c2"><b>⇄</b><h3>{f2t}</h3><p>{f2d}</p></div>
+      <div class="card c3"><b>Aa</b><h3>{f3t}</h3><p>{f3d}</p></div>
+      <div class="card c4"><b>⌘</b><h3>{f4t}</h3><p>{f4d}</p></div>
+      <div class="card c1"><b>3+</b><h3>{f5t}</h3><p>{f5d}</p></div>
+      <div class="card c2"><b>&lt;/&gt;</b><h3>{f6t}</h3><p>{f6d}</p></div>
+      <div class="card c3"><b>▭▭</b><h3>{f7t}</h3><p>{f7d}</p></div>
+      <div class="card c4"><b>16</b><h3>{f8t}</h3><p>{langnames}</p></div>
+    </div>
+  </div>
+</section>
+<section class="wrap steps">
+  <h2>{steps_h}</h2>
+  <ol>
+    <li><p><b>{s1t}</b> {s1d}</p></li>
+    <li><p><b>{s2t}</b> {s2d}</p></li>
+    <li><p><b>{s3t}</b> {s3d}</p></li>
+  </ol>
+</section>
+<section id="privacy" class="wrap">
+  <div class="priv">
+    <div><h2>{priv_h}</h2><p>{priv_d}</p></div>
+    <a href="{privacy}">{priv_link} →</a>
+  </div>
+</section>
+</main>
+<footer class="wrap foot">
+  <span>© 2026 Keymeleon</span>
+  <span><a href="{privacy}">{priv_link}</a> · <a href="https://clipjar-app.pages.dev/">Clipjar</a></span>
+</footer>
+<script src="/main.js" defer></script>
+</body>
+</html>
