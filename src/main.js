@@ -1,6 +1,6 @@
 // Аналітика без куків: Cloudflare Web Analytics і Umami (той самий сайт «Apps», що й Clipjar; Keymeleon відрізняється за hostname).
 var ANALYTICS = {
-  cloudflareToken: '',
+  cloudflareToken: 'dc4a1addb3e34c32bff1e9236ef40120',
   umamiWebsiteId: '8b1a159b-0179-4d12-93ad-12dc84ec43e2'
 };
 (function () {
