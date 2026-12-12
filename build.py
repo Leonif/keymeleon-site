@@ -2,7 +2,7 @@
 """Збирає статичний сайт Keymeleon у dist/: сторінка на кожну з 16 мов, англійська в корені."""
 import json, os, shutil, html
 SITE = 'https://keymeleon.pages.dev'
-REL = 'https://github.com/Leonif/keymeleon/releases/download/v0.1/'
+REL = 'https://github.com/Leonif/keymeleon-site/releases/download/v0.1/'
 ROOT = os.path.dirname(os.path.abspath(__file__)); SRC = os.path.join(ROOT, 'src'); OUT = os.path.join(ROOT, 'dist')
 S = json.load(open(os.path.join(SRC, 'strings.json')))
 ORDER = ['uk', 'en', 'az', 'be', 'et', 'hy', 'ka', 'kk', 'ky', 'lt', 'lv', 'ro', 'ru', 'tg', 'tk', 'uz']
