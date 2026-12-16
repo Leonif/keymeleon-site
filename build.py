@@ -10,7 +10,7 @@ TPL = open(os.path.join(SRC, 'page.html')).read()
 CLIPS = [c for c in ('clip1', 'clip2', 'clip3') if os.path.exists(os.path.join(SRC, 'img', c + '.mp4'))]
 path = lambda l: '/' if l == 'en' else f'/{l}/'
 PRIV = {'uk': '/uk/privacy/', 'en': '/privacy/'}
-AUTODETECT = """<script>(function(){try{var s=localStorage.getItem('lang');if(s)return;var L=%s;var n=(navigator.languages||[navigator.language||'']);for(var i=0;i<n.length;i++){var c=(n[i]||'').slice(0,2).toLowerCase();if(c==='en')return;if(L.indexOf(c)>=0){location.replace('/'+c+'/');return;}}}catch(e){}})();</script>""" % json.dumps([l for l in ORDER if l != 'en'])
+AUTODETECT = """<script>(function(){try{var s=localStorage.getItem('lang');if(s)return;var L=%s;var n=(navigator.languages||[navigator.language||'']);for(var i=0;i<n.length;i++){var c=(n[i]||'').slice(0,2).toLowerCase();if(c==='en')return;if(L.indexOf(c)>=0){sessionStorage.setItem('from',JSON.stringify({r:document.referrer,q:location.search}));location.replace('/'+c+'/');return;}}}catch(e){}})();</script>""" % json.dumps([l for l in ORDER if l != 'en'])
 
 def page(l):
     t = {k: html.escape(v, quote=True) for k, v in S[l].items()}
