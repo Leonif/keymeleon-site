@@ -7,4 +7,4 @@ Static site for Keymeleon (https://keymeleon.pages.dev), 16 languages.
 - `python3 build.py` - builds `dist/` (root = English with browser-language redirect, `/<code>/` per language)
 - Deploy: `npx wrangler pages deploy dist --project-name keymeleon`
 
-Downloads come from GitHub releases of this repo (`v0.2`: `Keymeleon-0.2-uk.dmg`, `Keymeleon-0.2-en.dmg`).
+Downloads come from GitHub releases of this repo (`v0.2.1`: `Keymeleon-0.2.1-uk.dmg`, `Keymeleon-0.2.1-en.dmg`).
